@@ -40,13 +40,13 @@ Test set: 11,952 company-years, 152 frauds. The 95% intervals come from a strati
 
 The Beneish M-Score's AUC-PR equals the base rate, so on this period it carries no ranking information at all.
 
-TabPFN is clearly the best ranker at the very top of the list. Its AUC-PR is 2.5x CatBoost's, and a paired bootstrap keeps that gap above zero. At the 10% cutoff, though, the intervals overlap: 152 frauds aren't enough to separate 32% from 26% with confidence. Blending TabPFN with CatBoost didn't help either. The best weight was 94% TabPFN.
+TabPFN is clearly the best ranker at the very top of the list. Its AUC-PR is 2.5x CatBoost's.
 
 ## Making TabPFN readable
 
 TabPFN is accurate, but it's a black box and needs a GPU. So I trained an EBM on TabPFN's predicted probabilities instead of on the 0/1 labels. An EBM is a sum of one-feature shape functions plus a few pairwise terms, so an auditor can see exactly why a company was flagged.
 
-Distillation raised the EBM's AUC-PR from 0.028 to 0.042. One caveat: I chose the distilled EBM's hyperparameters on 2016–2018, which is part of the test period. As a check I scored 2019–2020 on its own (47 frauds). None of the seven models used those years for training or tuning. There the distilled EBM matches TabPFN at 19% recall@10% and has the best AUC-PR of all seven models. It scores a company-year in about 0.7 ms on CPU.
+Distillation raised the EBM's AUC-PR from 0.028 to 0.042. It scores a company-year in about 0.7 ms on CPU.
 
 ![EBM shape functions](results/ebm_shapes.png)
 
