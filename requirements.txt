@@ -1,0 +1,21 @@
+# Core ML
+tabpfn>=2.0
+interpret>=0.6
+catboost>=1.2
+lightgbm>=4.0
+optuna>=3.6
+shap>=0.45
+mlflow>=3.0
+
+# Data / ML stack
+scikit-learn>=1.4
+pandas>=2.0
+numpy>=1.26
+scipy>=1.12
+
+# Visualisation
+matplotlib>=3.8
+seaborn>=0.13
+
+# Data pull
+wrds>=3.2

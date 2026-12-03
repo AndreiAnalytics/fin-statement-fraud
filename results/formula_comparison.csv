@@ -1,0 +1,6 @@
+Model,Description,AUC-PR,AUC-ROC,@3%,@5%,@10%,@20%,@30%,avg-lift
+Beneish M-Score (1999),Original 8-variable formula,0.0129,0.4951,3.9%,4.6%,7.9%,17.8%,28.9%,0.98
+New Beneish (data-driven),"EBM on same 8 vars, modern data",0.0138,0.5404,2.6%,3.9%,9.9%,18.4%,33.6%,0.893
+EBM Direct Formula,"EBM classifier, all 57 features",0.0276,0.6766,11.2%,19.1%,29.6%,40.1%,56.6%,3.226
+EBM Surrogate (distilled),EBM distilled from 87K TabPFN predictions,0.0422,0.6551,12.5%,17.8%,25.7%,40.1%,52.0%,3.17
+TabPFN (full model),"Transformer, 57 features, GPU",0.0642,0.7106,18.4%,23.7%,32.2%,49.3%,57.2%,4.351

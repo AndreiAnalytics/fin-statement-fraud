@@ -1,0 +1,42 @@
+# Data: WRDS (Compustat, CRSP, Audit Analytics) is licensed, regenerate with src/
+data/*
+!data/labels/
+data/labels/*
+!data/labels/AAER_firm_year.csv
+!data/labels/fraud_labels_final.csv
+
+# Models, caches, experiment tracking
+models/
+catboost_info/
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+analysis_run.ipynb
+analysis.html
+
+# Local work not part of the project
+.claude/
+src/*
+!src/pull_compustat.py
+!src/pull_aaer_ciks.py
+!src/build_labels.py
+!src/pull_compustat_crsp.py
+!src/compare_label_sources.py
+!src/data_quality.py
+!src/metrics.py
+*.pptx
+*.pdf
+*.json
+*.html
+unpacked/
+v2_unpacked/
+slides_qa/
+/*.py
+tabpfn_gpu_test.ipynb
+PROJECT_OVERVIEW.md
+/formula_comparison.csv
