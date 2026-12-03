@@ -86,7 +86,7 @@ python src/build_labels.py          # merge with Bao et al. into data/labels/fra
 python src/pull_compustat_crsp.py   # final CRSP-linked panel with labels
 
 jupyter notebook analysis.ipynb     # features, models, evaluation, MLflow
-pytest tests                        # metric tests, no data needed
+python -m pytest tests              # metric tests, no data needed
 ```
 
 `tabpfn_training.ipynb` needs a GPU. It writes TabPFN's predictions to `models/`, and `analysis.ipynb` picks them up from there.

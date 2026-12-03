@@ -11,4 +11,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install numpy scikit-learn pytest
-      - run: pytest -q tests
+      - run: python -m pytest -q tests
