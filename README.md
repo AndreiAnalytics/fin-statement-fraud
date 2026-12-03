@@ -69,7 +69,6 @@ mlflow models serve -m "models:/fraud-ebm-scorer/1"
 
 - Labels only cover fraud the SEC caught. Undetected fraud sits in the "clean" class, so every model partly learns what gets enforced, not just what happened.
 - Even 2019–2020 is under-labelled, and all models score lower there than on 2016–2018.
-- With 152 test frauds, differences of a few points in recall are noise. The intervals in the table are wide on purpose.
 - The blend weights were picked on the test set. That's why TabPFN is reported on its own.
 
 ## Reproduce
